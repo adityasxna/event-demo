@@ -1,7 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { Resend } from "resend";
 import { ConfirmationEmail } from "@/components/ConfirmationEmail";
-import { renderToString } from "react-dom/server";
 
 const resend = new Resend(process.env.RESEND_API_KEY);
 
@@ -24,15 +23,11 @@ export async function POST(req: NextRequest) {
 
     const registrationId = generateRegistrationId();
 
-    const emailHtml = renderToString(
-      ConfirmationEmail({ fullName, registrationId })
-    );
-
     const { data, error } = await resend.emails.send({
       from: "TechSummit 2025 <onboarding@resend.dev>",
       to: email,
       subject: "Registration Confirmed - TechSummit 2025",
-      html: emailHtml,
+      react: ConfirmationEmail({ fullName, registrationId }),
     });
 
     if (error) {
