@@ -63,28 +63,28 @@ export function Hero() {
             groundbreaking talks, hands-on workshops, and unparalleled networking opportunities.
           </motion.p>
 
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.6 }}
-            className="flex flex-col sm:flex-row gap-4 justify-center pt-4"
-          >
-            <Button 
-              size="lg" 
-              className="text-lg px-8 py-6 rounded-full shadow-lg hover:shadow-xl transition-all"
-              onClick={scrollToRegistration}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, delay: 0.6 }}
+              className="flex flex-col sm:flex-row gap-4 justify-center pt-4"
             >
-              Register Now
-              <ArrowRight className="ml-2 w-5 h-5" />
-            </Button>
-            <Button 
-              size="lg" 
-              variant="outline"
-              className="text-lg px-8 py-6 rounded-full border-2"
-            >
-              View Schedule
-            </Button>
-          </motion.div>
+              <Button 
+                size="lg" 
+                className="text-lg px-8 py-6 rounded-full shadow-lg hover:shadow-xl transition-all pointer-events-auto"
+                onClick={scrollToRegistration}
+              >
+                Register Now
+                <ArrowRight className="ml-2 w-5 h-5" />
+              </Button>
+              <Button 
+                size="lg" 
+                variant="outline"
+                className="text-lg px-8 py-6 rounded-full border-2 pointer-events-auto"
+              >
+                View Schedule
+              </Button>
+            </motion.div>
 
           <motion.div
             initial={{ opacity: 0 }}
