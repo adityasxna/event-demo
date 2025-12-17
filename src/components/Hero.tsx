@@ -9,6 +9,10 @@ export function Hero() {
     document.getElementById("registration")?.scrollIntoView({ behavior: "smooth" });
   };
 
+  const scrollToSchedule = () => {
+    document.getElementById("schedule")?.scrollIntoView({ behavior: "smooth" });
+  };
+
   return (
       <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-br from-indigo-950 via-purple-950 to-blue-950">
         <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1462331940025-496dfbfc7564?q=80&w=2011&auto=format&fit=crop')] bg-cover bg-center opacity-30" />
@@ -71,7 +75,7 @@ export function Hero() {
             >
               <Button 
                 size="lg" 
-                className="text-lg px-8 py-6 rounded-full shadow-lg hover:shadow-xl transition-all pointer-events-auto"
+                className="text-lg px-8 py-6 rounded-full shadow-lg hover:shadow-xl transition-all pointer-events-auto cursor-pointer"
                 onClick={scrollToRegistration}
               >
                 Register Now
@@ -80,7 +84,8 @@ export function Hero() {
               <Button 
                 size="lg" 
                 variant="outline"
-                className="text-lg px-8 py-6 rounded-full border-2 pointer-events-auto"
+                className="text-lg px-8 py-6 rounded-full border-2 pointer-events-auto cursor-pointer"
+                onClick={scrollToSchedule}
               >
                 View Schedule
               </Button>
