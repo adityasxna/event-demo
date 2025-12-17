@@ -10,8 +10,10 @@ export function Hero() {
   };
 
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-br from-primary/5 via-background to-accent/5">
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,rgba(120,60,240,0.1),transparent_50%),radial-gradient(circle_at_70%_80%,rgba(255,180,50,0.08),transparent_50%)]" />
+      <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-br from-indigo-950 via-purple-950 to-blue-950">
+        <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1462331940025-496dfbfc7564?q=80&w=2011&auto=format&fit=crop')] bg-cover bg-center opacity-30" />
+        <div className="absolute inset-0 bg-gradient-to-b from-indigo-950/60 via-purple-950/80 to-blue-950/90" />
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,rgba(120,60,240,0.1),transparent_50%),radial-gradient(circle_at_70%_80%,rgba(255,180,50,0.08),transparent_50%)]" />
       
       <div className="container mx-auto px-4 py-20 relative z-10">
         <div className="max-w-5xl mx-auto text-center space-y-8">
