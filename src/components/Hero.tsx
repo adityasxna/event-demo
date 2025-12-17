@@ -90,10 +90,10 @@ export function Hero() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 1, delay: 0.8 }}
-            className="pt-12 text-sm text-muted-foreground"
-          >
-              <p className="drop-shadow-[0_2px_6px_rgba(0,0,0,0.8)]">Trusted by leading companies worldwide</p>
-          </motion.div>
+              className="pt-12 text-sm"
+            >
+                <p className="text-white/60 drop-shadow-[0_2px_6px_rgba(0,0,0,0.8)]">Trusted by leading companies worldwide</p>
+            </motion.div>
         </div>
       </div>
 
